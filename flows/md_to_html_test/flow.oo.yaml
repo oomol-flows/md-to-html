@@ -1,0 +1,14 @@
+title: "%markdown-to-html-test-flow%"
+nodes:
+  - node_id: md_to_html#1
+    task: self::md_to_html
+    inputs_from:
+      - handle: markdown_content
+        value: /oomol-driver/oomol-storage/md/uuussa.md
+      - handle: extensions
+        value:
+          - tables
+          - fenced_code
+          - codehilite
+      - handle: output_format
+        value: html5

@@ -1,0 +1,10 @@
+{
+  "md-to-html": "MD 转 Html",
+  "this-project-provides-an-easy-to-use-workflow-for-converting-mar": "该项目提供了一个易于使用的工作流程，用于将 Markdown 文档转换为专业的 HTML 格式。它专为内容创作者、作家、文档团队以及任何需要将 Markdown 文件转换为可用于网页的 HTML 文档的人设计。",
+  "markdown-to-html-test-flow": "Markdown 转 HTML 测试流程",
+  "markdown-to-html-converter": "Markdown 转 HTML 转换器",
+  "convert-markdown-content-to-html-format-with-support-for-various": "将 Markdown 内容转换为 HTML 格式，并支持诸如表格、代码高亮和脚注等多种扩展功能。",
+  "markdown-text-content-to-convert-to-html": "要转换为HTML的Markdown文本内容",
+  "markdown-extensions-to-enable-tables-codehilite-etc": "要启用的 Markdown 扩展（表格、代码高亮等）。",
+  "html-output-format-configuration": "HTML输出格式配置"
+}

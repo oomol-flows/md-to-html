@@ -1,0 +1,11 @@
+version: 0.0.1
+scripts:
+  bootstrap: |
+    npm install
+    poetry install --no-root
+icon: ./icon.png
+name: md-to-html
+repository: https://github.com/oomol-flows/md-to-html.git
+releaseNotes: init
+displayName: "%md-to-html%"
+description: "%this-project-provides-an-easy-to-use-workflow-for-converting-mar%"

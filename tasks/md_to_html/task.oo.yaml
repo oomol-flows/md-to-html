@@ -1,0 +1,80 @@
+inputs_def:
+  - handle: markdown_content
+    description: "%markdown-text-content-to-convert-to-html%"
+    json_schema:
+      type: string
+      ui:widget: file
+      ui:options:
+        filters:
+          - name: Markdown Files
+            extensions:
+              - md
+              - markdown
+              - txt
+        excludeAll: false
+    nullable: false
+
+  - handle: extensions
+    description: "%markdown-extensions-to-enable-tables-codehilite-etc%"
+    json_schema:
+      type: array
+      items:
+        type: string
+        enum:
+          - tables
+          - codehilite
+          - fenced_code
+          - footnotes
+          - toc
+          - attr_list
+          - def_list
+          - abbr
+          - md_in_html
+      ui:widget: multi-select
+      default:
+        - tables
+        - fenced_code
+        - codehilite
+    value:
+    nullable: true
+
+  - handle: output_format
+    description: "%html-output-format-configuration%"
+    json_schema:
+      type: string
+      enum:
+        - html5
+        - xhtml
+        - html4
+      default: html5
+    value: html5
+    nullable: true
+
+outputs_def:
+  - handle: html_content
+    description: "Generated HTML content from markdown"
+    json_schema:
+      type: string
+
+  - handle: output_file
+    description: "Save HTML content to file"
+    json_schema:
+      type: string
+      ui:widget: save
+      ui:options:
+        filters:
+          - name: HTML Files
+            extensions:
+              - html
+              - htm
+        excludeAll: true
+
+executor:
+  name: python
+  options:
+    entry: __init__.py
+    spawn: false
+
+title: "%markdown-to-html-converter%"
+icon: ":carbon:html:"
+description: "%convert-markdown-content-to-html-format-with-support-for-various%"
